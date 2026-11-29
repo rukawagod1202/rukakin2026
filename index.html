@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>るかわさん ランダム配信</title>
+  <meta name="description" content="るかわさんの過去配信からランダムに1本へ移動します。">
+  <meta name="robots" content="noindex">
+</head>
+<body>
+  <p>るかわさんの配信へ移動しています…</p>
+  <p>自動で移動しない場合は <a id="fallback" href="#">こちらをクリック</a> してください。</p>
+  <script>
+    const videos = [
+      'https://twitcasting.tv/rukawagod/movie/843294714',
+      'https://twitcasting.tv/rukawagod/movie/842998596',
+      'https://twitcasting.tv/rukawagod/movie/842712100',
+      'https://twitcasting.tv/rukawagod/movie/842144132',
+      'https://twitcasting.tv/rukawagod/movie/841791456',
+      'https://twitcasting.tv/rukawagod/movie/841423021',
+      'https://twitcasting.tv/rukawagod/movie/841242828',
+      'https://twitcasting.tv/rukawagod/movie/840877809',
+      'https://twitcasting.tv/rukawagod/movie/840558596',
+      'https://twitcasting.tv/rukawagod/movie/840514173',
+      'https://twitcasting.tv/rukawagod/movie/840191934',
+      'https://twitcasting.tv/rukawagod/movie/839879372',
+      'https://twitcasting.tv/rukawagod/movie/839392037',
+      'https://twitcasting.tv/rukawagod/movie/839345781',
+      'https://twitcasting.tv/rukawagod/movie/839304247',
+      'https://twitcasting.tv/rukawagod/movie/838949796',
+      'https://twitcasting.tv/rukawagod/movie/838685967',
+      'https://twitcasting.tv/rukawagod/movie/838415814',
+      'https://twitcasting.tv/rukawagod/movie/837687031',
+      'https://twitcasting.tv/rukawagod/movie/837044707',
+      'https://twitcasting.tv/rukawagod/movie/836718583',
+      'https://twitcasting.tv/rukawagod/movie/836114545',
+      'https://twitcasting.tv/rukawagod/movie/835077990',
+      'https://twitcasting.tv/rukawagod/movie/834462275',
+      'https://twitcasting.tv/rukawagod/movie/834364921',
+      'https://twitcasting.tv/rukawagod/movie/834135348',
+      'https://twitcasting.tv/rukawagod/movie/833755840',
+      'https://twitcasting.tv/rukawagod/movie/833743301',
+      'https://twitcasting.tv/rukawagod/movie/833691051',
+      'https://twitcasting.tv/rukawagod/movie/833639904',
+      'https://twitcasting.tv/rukawagod/movie/833607552',
+      'https://twitcasting.tv/rukawagod/movie/833597366',
+      'https://twitcasting.tv/rukawagod/movie/833505906',
+      'https://twitcasting.tv/rukawagod/movie/833403309',
+      'https://twitcasting.tv/rukawagod/movie/833356824',
+      'https://twitcasting.tv/rukawagod/movie/833159711',
+      'https://twitcasting.tv/rukawagod/movie/832723508',
+      'https://twitcasting.tv/rukawagod/movie/832430373',
+      'https://twitcasting.tv/rukawagod/movie/832389588',
+      'https://twitcasting.tv/rukawagod/movie/832138068',
+      'https://twitcasting.tv/rukawagod/movie/832089189',
+      'https://twitcasting.tv/rukawagod/movie/831746027',
+      'https://twitcasting.tv/rukawagod/movie/831694682',
+      'https://twitcasting.tv/rukawagod/movie/831350093',
+      'https://twitcasting.tv/rukawagod/movie/831002297',
+      'https://twitcasting.tv/rukawagod/movie/830837788',
+      'https://twitcasting.tv/rukawagod/movie/830696795',
+      'https://twitcasting.tv/rukawagod/movie/830300400',
+      'https://twitcasting.tv/rukawagod/movie/829960619',
+      'https://twitcasting.tv/rukawagod/movie/829668040',
+      'https://twitcasting.tv/rukawagod/movie/829620104',
+      'https://twitcasting.tv/rukawagod/movie/829378718',
+      'https://twitcasting.tv/rukawagod/movie/829322843',
+      'https://twitcasting.tv/rukawagod/movie/828987829',
+      'https://www.youtube.com/live/HKy7aLVtEUI',
+      'https://www.youtube.com/live/X84KaygCTlw',
+      'https://www.youtube.com/live/ZCmmMI4KBNE'
+    ];
+    const chosen = videos[Math.floor(Math.random() * videos.length)];
+    document.getElementById('fallback').href = chosen;
+    window.location.replace(chosen);
+  </script>
+</body>
+</html>
